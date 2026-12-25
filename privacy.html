@@ -1,39 +1,66 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy policy · Docs for Mac</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
+<title>Privacy policy · Workspace</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body>
 <header><img src="icon.png" alt=""><h1>Privacy policy</h1></header>
-<p><em>Last updated: 20 December 2026</em></p>
-<p>This policy explains how Docs for Mac (“the app”) handles your information, including data from your Google account.</p>
+<p><em>Last updated: 25 December 2026</em></p>
+<p>This policy explains how Workspace (“the app”, formerly called Docs for Mac) handles your information, including data from your Google account. It covers the app on Mac, Windows, Android, iPhone and iPad.</p>
 <h2>Summary</h2>
-<p>The app runs entirely on your Mac. It has no server of its own, does not collect analytics or telemetry, and does not send your data to anyone other than Google.</p>
-<h2>Data the app accesses</h2>
+<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell or share your data. Your files go only to Google, when you use Google Drive, and between your own devices when you connect them.</p>
+<h2>Data from your Google account</h2>
 <p>When you sign in with Google, the app requests these permissions:</p>
 <ul>
 <li><strong>Basic profile</strong> (<code>openid</code>, <code>email</code>, <code>profile</code>): your name, email address and profile picture, used to show which account you're signed in with and to let you switch between accounts.</li>
-<li><strong>Google Drive</strong> (<code>https://www.googleapis.com/auth/drive</code>): used to list your Google Docs, Sheets and Slides files, download the ones you open, save your edits back to them, create new files you ask for, and read and write comments on them. Full Drive access is needed so the app can open and save files it did not create itself.</li>
-</ul>
-<h2>How the data is used</h2>
-<p>Google user data is used only to provide the app's features to you: showing, editing, syncing and saving your own files. It is not used for advertising, sold, shared with third parties, or used to train AI or machine-learning models. No person other than you reads your data.</p>
-<h2>Where the data is stored</h2>
+<li><strong>Google Drive</strong> (<code>https://www.googleapis.com/auth/drive</code>): full Drive access is needed so the app can open and save Google Docs, Sheets, Slides and PDFs that it did not create itself. It is used to:
 <ul>
-<li><strong>Sign-in tokens</strong> are stored on your Mac, encrypted with the macOS Keychain.</li>
-<li><strong>Offline copies</strong> of recently opened files and any local-only files are stored on your Mac so you can work without an internet connection.</li>
-<li>Nothing is stored on any server run by the app. Your files stay in your Google Drive under Google's own terms and privacy policy.</li>
+<li>list your files, folders, starred files and files shared with you, and search them;</li>
+<li>download the files you open, keep offline copies, and save your edits back to them;</li>
+<li>create, copy, rename, move and delete files and folders when you ask it to;</li>
+<li>read, add, reply to and resolve comments, and read suggested edits;</li>
+<li>read the other spreadsheets that a sheet links to (<code>IMPORTRANGE</code>), when you link them;</li>
+<li>upload pictures, videos and sounds you add to a Google Doc or Slides presentation. Pictures are shared by link for the few seconds Google needs to copy them into the document, then deleted. Videos and sounds go in a Drive folder called “Workspace videos and sounds”;</li>
+<li>connect your phone to your computer for the slideshow remote and phone scanning when they're not on the same network: the two devices leave each other small temporary files in your Drive (“Workspace remote control (temporary)”), which are deleted when the connection ends. What's in them is encrypted between your two devices.</li>
+</ul></li>
+</ul>
+<h2>How Google data is used</h2>
+<p>Google user data is used only to provide the app's features to you. It is not used for advertising, not sold, not shared with third parties, and not used to train AI or machine-learning models. No person other than you reads your data.</p>
+<h2>Limited Use</h2>
+<p>Workspace's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Where data is stored</h2>
+<ul>
+<li><strong>Sign-in tokens</strong> are stored on your device, protected by the system's secure storage: the Keychain on Mac, iPhone and iPad, Windows data protection (DPAPI) on Windows, and the Android Keystore on Android.</li>
+<li><strong>Offline copies</strong> of recently opened Drive files, version history, settings, your personal dictionary and saved signatures are stored on your device.</li>
+<li><strong>Files on your device</strong> are saved where you choose, and are never uploaded unless you upload them.</li>
+<li><strong>Secure files</strong> and their offline copies are encrypted on disk (AES-256-GCM) with a key kept in the system's secure storage. The PIN is stored only as a hash.</li>
+<li>Nothing is stored on any server run by the app. Files in your Google Drive stay under Google's own terms and privacy policy.</li>
+</ul>
+<h2>Camera, scanning and handwriting</h2>
+<p>The camera is used only to photograph pages you scan. Text recognition, including learning your handwriting, happens entirely on your device. If you teach the app your handwriting, the sample lines are kept on your device and passed, encrypted, to your other devices when they connect while signed in to the same Google account. “Forget my handwriting” removes them.</p>
+<h2>Connecting your devices and TVs</h2>
+<ul>
+<li><strong>Phone remote and phone scanning</strong> connect your phone and computer directly over your local network, or over the internet when they're on different networks. You approve each phone once by matching a number shown on both. Everything sent between them is encrypted. To set up a direct connection over the internet, the devices contact public STUN servers run by Cloudflare and Google, which see your devices' IP addresses but none of your content.</li>
+<li><strong>Casting</strong> sends the picture and sound straight to a TV or screen on your own network. No account or internet service is involved. Pairing keys for TVs are kept encrypted on your device.</li>
+<li>The list of allowed phones and TVs is kept encrypted on your device. Allowed phones can be removed in the app at any time.</li>
+</ul>
+<h2>Other internet connections</h2>
+<ul>
+<li>To check whether you're online, the app occasionally contacts <code>google.com</code> without sending any of your data.</li>
+<li>If you add a YouTube or Vimeo video to a presentation, it is played from that site, which receives the request like any web page would. If you add a video from a web address, the app downloads it from that address.</li>
+<li>“Search the web” in the right-click menu opens your browser with a Google search for the text you chose.</li>
 </ul>
 <h2>Sharing</h2>
-<p>The app sends data only to Google's APIs, over encrypted HTTPS connections, to read and save your files. It does not share your data with anyone else.</p>
-<h2>Limited Use</h2>
-<p>Docs for Mac's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>The app sends your data only to Google's APIs, over encrypted HTTPS connections, and between your own devices as described above. It does not share your data with anyone else.</p>
 <h2>Removing your data</h2>
 <ul>
-<li>Remove an account in the app's Settings to delete its tokens and offline copies from your Mac.</li>
+<li>Remove an account in the app to revoke its access with Google and delete its tokens and offline copies from your device.</li>
 <li>Revoke the app's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-<li>Deleting the app and its folder in <code>~/Library/Application Support</code> removes everything it stored on your Mac.</li>
+<li>Uninstalling the app and deleting its data folder removes everything it stored on your device. Your own files stay where you saved them.</li>
 </ul>
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect information from them.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 <h2>Contact</h2>
-<p>For questions about this policy, contact the developer through the email address shown on the app's Google sign-in screen.</p>
-<footer><a href="index.html">Docs for Mac home</a></footer>
+<p>For questions about this policy, contact the developer at the email address shown on the app's Google sign-in screen.</p>
+<footer><a href="index.html">Workspace home</a></footer>
 </body></html>
