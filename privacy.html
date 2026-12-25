@@ -3,10 +3,10 @@
 <title>Privacy policy · Workspace</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body>
 <header><img src="icon.png" alt=""><h1>Privacy policy</h1></header>
-<p><em>Last updated: 25 December 2026</em></p>
+<p><em>Last updated: 25 December 2026 (version 1.17)</em></p>
 <p>This policy explains how Workspace (“the app”, formerly called Docs for Mac) handles your information, including data from your Google account. It covers the app on Mac, Windows, Android, iPhone and iPad.</p>
 <h2>Summary</h2>
-<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell your data. Your files go only to Google, when you use Google Drive, to people you choose to share a Drive file with, and between your own devices when you connect them.</p>
+<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell your data. Your files go only to Google, when you use Google Drive, to people you choose to share a Drive file with, and directly to devices you choose on your local network when you send a file or collaborate on one.</p>
 <h2>Data from your Google account</h2>
 <p>When you sign in with Google, the app requests these permissions:</p>
 <ul>
@@ -37,10 +37,11 @@
 </ul>
 <h2>Camera, scanning and handwriting</h2>
 <p>The camera is used only to photograph pages you scan. Text recognition, including learning your handwriting, happens entirely on your device. If you teach the app your handwriting, the sample lines are kept on your device and passed, encrypted, to your other devices when they connect while signed in to the same Google account. “Forget my handwriting” removes them.</p>
-<h2>Connecting your devices and TVs</h2>
+<h2>Connecting devices and TVs</h2>
 <ul>
 <li><strong>Phone remote and phone scanning</strong> connect your phone and computer directly over your local network, or over the internet when they're on different networks. You approve each phone once by matching a number shown on both. Everything sent between them is encrypted. To set up a direct connection over the internet, the devices contact public STUN servers run by Cloudflare and Google, which see your devices' IP addresses but none of your content.</li>
-<li><strong>Sending files between Workspace devices</strong> goes directly over your local network to another device running Workspace that you've allowed, by comparing six digits shown on both. Everything sent is encrypted. A received file is always saved as a new file and never replaces one you have.</li>
+<li><strong>Sending files</strong> goes directly over your local network to another device running Workspace that you pick, which may be your own or someone else's. Each device is allowed once, by comparing six digits shown on both. A Drive file is sent as a copy. Everything sent is encrypted, nothing goes through a server or the internet, and a received file is always saved as a new file that never replaces one already there.</li>
+<li><strong>Collaborate</strong> lets devices you invite on your local network open and edit a file kept on your device at the same time. Only files on your device can be used, not Drive files, secure files or password-protected PDFs. Everyone in the session sees the file's content and where the others are working in it. It goes directly between the devices, encrypted, never through a server or the internet. When the session ends, nothing stays on the guests' devices unless they choose to save a copy.</li>
 <li><strong>Casting</strong> sends the picture and sound straight to a TV or screen on your own network. No account or internet service is involved. Pairing keys for TVs are kept encrypted on your device.</li>
 <li>The list of allowed phones and TVs is kept encrypted on your device. Allowed phones can be removed in the app at any time.</li>
 </ul>
@@ -51,7 +52,7 @@
 <li>“Search the web” in the right-click menu opens your browser with a Google search for the text you chose.</li>
 </ul>
 <h2>Sharing</h2>
-<p>The app sends your data only to Google's APIs, over encrypted HTTPS connections, and between your own devices as described above. It shares a file with other people only when you ask it to, through Google Drive's sharing. It does not share your data with anyone else.</p>
+<p>The app sends your data to Google's APIs, over encrypted HTTPS connections, and directly to the devices you choose, as described above. It shares a file with other people only when you ask it to: through Google Drive's sharing, by sending it to a device, or by inviting a device to collaborate. It does not share your data with anyone else.</p>
 <h2>Removing your data</h2>
 <ul>
 <li>Remove an account in the app to revoke its access with Google and delete its tokens and offline copies from your device.</li>
