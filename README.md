@@ -15,6 +15,7 @@ It was first called Docs for Mac.
 - **Files on your device** that are never uploaded, saved as real .docx, .xlsx, .pptx and .pdf files.
 - **Presentations** with transitions, animations, Morph, videos, timers, a presenter view and a phone remote.
 - **PDF editing:** mark up, forms and signatures, page changes, redaction, text recognition, and scanning with a phone.
+- **Share and send:** share Drive files with people as Google Drive does, and send files straight to other Workspace devices.
 - **Casting** to a Chromecast or AirPlay TV over the local network.
 - **Secure files** locked with Touch ID, Face ID or a PIN and encrypted on disk, plus dark mode, version history and autocorrect.
 

@@ -6,7 +6,7 @@
 <p><em>Last updated: 25 December 2026</em></p>
 <p>This policy explains how Workspace (“the app”, formerly called Docs for Mac) handles your information, including data from your Google account. It covers the app on Mac, Windows, Android, iPhone and iPad.</p>
 <h2>Summary</h2>
-<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell or share your data. Your files go only to Google, when you use Google Drive, and between your own devices when you connect them.</p>
+<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell your data. Your files go only to Google, when you use Google Drive, to people you choose to share a Drive file with, and between your own devices when you connect them.</p>
 <h2>Data from your Google account</h2>
 <p>When you sign in with Google, the app requests these permissions:</p>
 <ul>
@@ -17,6 +17,7 @@
 <li>download the files you open, keep offline copies, and save your edits back to them;</li>
 <li>create, copy, rename, move and delete files and folders when you ask it to;</li>
 <li>read, add, reply to and resolve comments, and read suggested edits;</li>
+<li>show and change who can open a file, only when you open the “Share in Google Drive” window for it. The app reads the names, email addresses, profile pictures and roles of the people that one file is shared with, and shows them without saving them. At your request it adds, changes or removes people, or turns on access for anyone with the link. The email addresses you type, and any message you add, are sent to Google, which emails those people. The QR code for a file's link is made on your device;</li>
 <li>read the other spreadsheets that a sheet links to (<code>IMPORTRANGE</code>), when you link them;</li>
 <li>upload pictures, videos and sounds you add to a Google Doc or Slides presentation. Pictures are shared by link for the few seconds Google needs to copy them into the document, then deleted. Videos and sounds go in a Drive folder called “Workspace videos and sounds”;</li>
 <li>connect your phone to your computer for the slideshow remote and phone scanning when they're not on the same network: the two devices leave each other small temporary files in your Drive (“Workspace remote control (temporary)”), which are deleted when the connection ends. What's in them is encrypted between your two devices.</li>
@@ -29,7 +30,7 @@
 <h2>Where data is stored</h2>
 <ul>
 <li><strong>Sign-in tokens</strong> are stored on your device, protected by the system's secure storage: the Keychain on Mac, iPhone and iPad, Windows data protection (DPAPI) on Windows, and the Android Keystore on Android.</li>
-<li><strong>Offline copies</strong> of recently opened Drive files, version history, settings, your personal dictionary and saved signatures are stored on your device.</li>
+<li><strong>Offline copies</strong> of recently opened Drive files, version history, settings, your personal dictionary and saved signatures are stored on your device. A sync log on your device records requests that Google refuses, which can include an email address and message you typed when sharing a file.</li>
 <li><strong>Files on your device</strong> are saved where you choose, and are never uploaded unless you upload them.</li>
 <li><strong>Secure files</strong> and their offline copies are encrypted on disk (AES-256-GCM) with a key kept in the system's secure storage. The PIN is stored only as a hash.</li>
 <li>Nothing is stored on any server run by the app. Files in your Google Drive stay under Google's own terms and privacy policy.</li>
@@ -39,6 +40,7 @@
 <h2>Connecting your devices and TVs</h2>
 <ul>
 <li><strong>Phone remote and phone scanning</strong> connect your phone and computer directly over your local network, or over the internet when they're on different networks. You approve each phone once by matching a number shown on both. Everything sent between them is encrypted. To set up a direct connection over the internet, the devices contact public STUN servers run by Cloudflare and Google, which see your devices' IP addresses but none of your content.</li>
+<li><strong>Sending files between Workspace devices</strong> goes directly over your local network to another device running Workspace that you've allowed, by comparing six digits shown on both. Everything sent is encrypted. A received file is always saved as a new file and never replaces one you have.</li>
 <li><strong>Casting</strong> sends the picture and sound straight to a TV or screen on your own network. No account or internet service is involved. Pairing keys for TVs are kept encrypted on your device.</li>
 <li>The list of allowed phones and TVs is kept encrypted on your device. Allowed phones can be removed in the app at any time.</li>
 </ul>
@@ -49,7 +51,7 @@
 <li>“Search the web” in the right-click menu opens your browser with a Google search for the text you chose.</li>
 </ul>
 <h2>Sharing</h2>
-<p>The app sends your data only to Google's APIs, over encrypted HTTPS connections, and between your own devices as described above. It does not share your data with anyone else.</p>
+<p>The app sends your data only to Google's APIs, over encrypted HTTPS connections, and between your own devices as described above. It shares a file with other people only when you ask it to, through Google Drive's sharing. It does not share your data with anyone else.</p>
 <h2>Removing your data</h2>
 <ul>
 <li>Remove an account in the app to revoke its access with Google and delete its tokens and offline copies from your device.</li>
